@@ -77,7 +77,7 @@ print(anomalies)
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/data-analysis-toolkit.git
+git clone https://github.com/d2236355239-ux/battery-llm-ad.git
 ```
 
 2. Install dependencies:
